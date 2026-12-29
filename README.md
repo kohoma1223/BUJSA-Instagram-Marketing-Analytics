@@ -37,6 +37,10 @@ The dataset consists of 73 Instagram content observations manually collected fro
 | Reel | 6 | 8.2% |
 | **Total** | **73** | **100%** |
 
+![Content Format Distribution](visuals/content_format_distribution.png)
+
+![Content Purpose Distribution](visuals/content_purpose_distribution.png)
+
 ### Key Variables
 
 - Content format, purpose, and visual style
@@ -107,6 +111,12 @@ Calculated additional performance metrics, including:
 ## Key Findings
 
 ### RQ1: Content Format and Purpose
+
+![Views Distribution by Content Format](visuals/views_distribution_by_content_format.png)
+
+![Engagement by Content Format](visuals/engagement_by_content_format.png)
+
+![Engagement by Content Purpose](visuals/engagement_by_content_purpose.png)
 
 - Reels generate the highest average engagement rate (4.04%) among permanent content formats.
 - Excluding the highest-viewed reel reduces average reel views by 55.4%, but the average engagement rate remains strong at 4.09%.
