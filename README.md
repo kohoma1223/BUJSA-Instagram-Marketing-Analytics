@@ -128,6 +128,8 @@ These findings suggest that different content formats and purposes support diffe
 
 ### RQ2: Content Characteristics
 
+![Profile Visit Rate by Member Presence](visuals/profile_visit_by_member.png)
+
 - Content featuring members generates an average profile visit rate of 4.94%, compared to 2.04% for content without members, representing a 142% relative difference.
 - The positive association between member presence and profile visit rates persists within single-image posts, event reminders, and recruitment content.
 - Collaborative posts generate approximately 59% more average views and 60% higher average engagement rates than non-collaborative posts.
@@ -137,6 +139,8 @@ Member-focused content appears particularly effective at encouraging profile exp
 
 ### RQ3: Audience Acquisition
 
+![Non-Follower Views by Content Format](visuals/non_follower_views.png)
+
 - Reels generate the highest average non-follower view percentage (84.38%).
 - Carousels generate the highest average profile visit and follow rates among content formats.
 - Member introductions generate the highest average profile visit rate (7.31%) and follow rate among content purposes.
@@ -144,6 +148,8 @@ Member-focused content appears particularly effective at encouraging profile exp
 These results suggest that reels may be particularly effective for audience discovery, while carousels and member introductions may encourage greater interest in the organization.
 
 ### RQ4: Event Promotion Strategy
+
+![Engagement Rate by Promotional Timing](visuals/promotion_timing.png)
 
 - Posts and reels published 4–7 days before an event generate the highest average engagement rate (6.08%).
 - Stories published 1–3 days before an event demonstrate the lowest average exit rate (20.16%).
